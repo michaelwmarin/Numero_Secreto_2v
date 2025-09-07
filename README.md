@@ -1,6 +1,14 @@
-# 🔮 Jogo do Número Secreto v2
+# 🔮 Jogo do Número Secreto
 
-Um jogo de adivinhação desenvolvido com JavaScript, HTML e CSS, onde o objetivo é descobrir um número secreto em um número limitado de tentativas. O projeto conta com uma interface de tema futurista e utiliza a Web Speech API para fornecer feedback por voz.
+Um jogo de adivinhação desenvolvido com JavaScript, HTML e CSS, onde o objetivo é descobrir um número secreto em um número limitado de tentativas. Este projeto foi desenvolvido como parte de um estudo em Lógica de Programação, aplicando diversos conceitos fundamentais.
+
+## 🚀 Deploy do Projeto
+
+O projeto foi publicado e pode ser acessado através do link abaixo:
+
+[**Acessar o Jogo do Número Secreto**](https://SEU-LINK-AQUI.vercel.app/)
+
+*(Substitua o link acima pelo link gerado no Vercel ou GitHub Pages)*
 
 ## 📜 Descrição do Projeto
 
@@ -14,6 +22,16 @@ Este jogo desafia o jogador a adivinhar um número secreto gerado aleatoriamente
 * **Acessibilidade com Voz:** O jogo utiliza a Web Speech API para ler as mensagens e instruções em voz alta, em português.
 * **Sistema de Reinício:** Permite que o jogador inicie uma nova partida facilmente após o término da anterior.
 * **Design Responsivo:** A interface se ajusta para telas menores, escondendo elementos visuais não essenciais para garantir a jogabilidade.
+
+## 🎯 Principais Aprendizados
+
+Durante o desenvolvimento deste projeto, os seguintes conceitos foram aplicados e aprofundados:
+
+* **Funções e Manipulação do DOM:** Utilização de funções em JavaScript (`verificarChute`, `reiniciarJogo`) para estruturar o código e manipular dinamicamente os elementos HTML, alterando textos e estados dos botões na tela.
+* **Lógica de Programação:** Aplicação de condicionais (`if/else`) e operadores ternários para criar a mecânica central do jogo e fornecer feedback dinâmico.
+* **Uso de Listas (Arrays):** Implementação de uma lista para armazenar os números já sorteados, evitando a repetição em partidas consecutivas e melhorando a experiência de jogo.
+* **Manipulação de Strings e Números:** Tratamento de dados para exibir mensagens dinâmicas, como a contagem de tentativas no singular ou plural.
+* **Publicação de Projetos:** Prática com versionamento de código no **GitHub** e publicação do projeto na web utilizando o **Vercel**.
 
 ## 🛠️ Tecnologias Utilizadas
 
