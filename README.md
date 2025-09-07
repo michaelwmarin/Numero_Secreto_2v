@@ -1,0 +1,30 @@
+# 🔮 Jogo do Número Secreto v2
+
+Um jogo de adivinhação desenvolvido com JavaScript, HTML e CSS, onde o objetivo é descobrir um número secreto em um número limitado de tentativas. O projeto conta com uma interface de tema futurista e utiliza a Web Speech API para fornecer feedback por voz.
+
+## 📜 Descrição do Projeto
+
+Este jogo desafia o jogador a adivinhar um número secreto gerado aleatoriamente entre 1 e 10. O jogador tem um máximo de 3 tentativas para acertar o número. A cada chute, o sistema informa se o número secreto é maior ou menor, guiando o jogador até a resposta correta ou até que suas chances acabem. Ao final da partida, o jogador pode optar por iniciar um "Novo Jogo".
+
+## ✨ Funcionalidades
+
+* **Geração de Números Aleatórios:** Um novo número secreto é gerado a cada partida.
+* **Limite de Tentativas:** O jogador possui 3 tentativas para adivinhar o número.
+* **Feedback Interativo:** O sistema informa se o chute do jogador é maior ou menor que o número secreto.
+* **Acessibilidade com Voz:** O jogo utiliza a Web Speech API para ler as mensagens e instruções em voz alta, em português.
+* **Sistema de Reinício:** Permite que o jogador inicie uma nova partida facilmente após o término da anterior.
+* **Design Responsivo:** A interface se ajusta para telas menores, escondendo elementos visuais não essenciais para garantir a jogabilidade.
+
+## 🛠️ Tecnologias Utilizadas
+
+* **HTML5:** Utilizado para a estrutura básica da página do jogo.
+* **CSS3:** Responsável por toda a estilização, incluindo o fundo em gradiente, layout e responsividade.
+* **JavaScript:** Implementa toda a lógica do jogo, como a geração de números, verificação de chutes, manipulação do DOM e a funcionalidade de voz.
+* **Web Speech API:** Integrada para fornecer as respostas e instruções por meio de síntese de voz.
+* **Google Fonts:** As fontes 'Chakra Petch' e 'Inter' foram utilizadas para compor o estilo visual do jogo.
+
+## 🚀 Como Executar o Projeto
+
+1.  Faça o download ou clone o repositório.
+2.  Abra o arquivo `index.html` em seu navegador de preferência.
+3.  Pronto! Divirta-se jogando.
