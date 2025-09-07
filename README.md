@@ -6,7 +6,7 @@ Um jogo de adivinhação desenvolvido com JavaScript, HTML e CSS, onde o objetiv
 
 O projeto foi publicado e pode ser acessado através do link abaixo:
 
-[**Acessar o Jogo do Número Secreto**](https://SEU-LINK-AQUI.vercel.app/)
+[**Acessar o Jogo do Número Secreto**]([Site](https://numero-secreto-2v.vercel.app/))
 
 *(Substitua o link acima pelo link gerado no Vercel ou GitHub Pages)*
 
